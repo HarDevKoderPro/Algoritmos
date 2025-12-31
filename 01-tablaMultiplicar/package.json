@@ -1,0 +1,19 @@
+{
+  "name": "01-tablamultiplicar",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/domain/tablaMultiplicar.js",
+  "scripts": {
+    "test": "jest --verbose",
+    "tabla": "node src/adapters/tablaMultiplicarManual.js"
+  },
+  "keywords": [],
+  "author": "SharkCoder",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
